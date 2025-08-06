@@ -1,0 +1,15 @@
+.card{
+  justify-items: center;
+  align-items: center;
+  float: left;
+
+  flex-direction: column;
+  display: flex;
+  background-color: #f8f9fa;
+  border: 1px solid #3878b7;
+  border-radius: 0.25rem;
+  padding:10px;
+  margin-right: 50px;
+  margin-bottom: 20px;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}

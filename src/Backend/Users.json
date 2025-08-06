@@ -1,0 +1,40 @@
+{
+  "users":[
+    {
+      "name":"Surya prakash",
+      "email":"surya.parkash@example.com",
+      "phone":"123-456-7890",
+      "address":"123 Main St, Cityville, Country"
+    },
+    {
+      "name":"Jane Smith",
+      "email":"jane.smith@example.com",
+      "phone":"987-654-3210",
+      "address":"456 Elm St, Townsville, Counvtry"
+    },
+    {
+      "name":"Alice Johnson",
+      "email":"alice.johnson@example.com",
+      "phone":"555-555-5555",
+      "address":"321 Pine St, Forestville, Country"
+    },
+    {
+      "name":"Bob Brown",
+      "email":"bob.brown@example.com",
+      "phone":"123-456-7890",
+      "address":"123 Main St, Cityville, Country"
+    },
+    {
+      "name":"Charlie Davis",
+      "email":"charlie.davis@example.com",
+      "phone":"555-555-5555",
+      "address":"789 Oak St, Hilltown, Country"
+    },
+    {
+      "name":"Diana Prince",
+      "email":"diana.prince@example.com",
+      "phone":"555-555-5555",
+      "address":"456 Elm St, Metropolis, Country"
+    }
+  ]
+}
